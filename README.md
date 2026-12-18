@@ -14,10 +14,11 @@
 
 ### 👨‍💻 Projects
 
-- [**cowat-v2**](https://github.com/ntatoud/cowat-v2) — Carpooling management platform for organizations (full-stack TypeScript)
-- [**react-http**](https://github.com/ntatoud/react-http) — A React renderer for HTTP servers: define backend routes declaratively with JSX
-- [**achievements-manager**](https://github.com/ntatoud/achievements-manager) — Type-safe achievement tracking for web apps, tiny core with optional React bindings
-- [**typed-variant-system**](https://github.com/ntatoud/typed-variant-system) — Minimal, type-safe core for defining variant systems
+<p>
+  <a href="https://github.com/ntatoud/zenvie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zenvie-dark.svg"><img src="assets/cards/zenvie-light.svg" width="49%" alt="Zenvie: wishlists shared with friends"></picture></a>
+  <a href="https://github.com/ntatoud/courriel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/courriel-dark.svg"><img src="assets/cards/courriel-light.svg" width="49%" alt="Courriel: desktop mail client your AI agent can sort"></picture></a>
+  <a href="https://github.com/BearStudio/cowat-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cowat-dark.svg"><img src="assets/cards/cowat-light.svg" width="49%" alt="Cowat: carpooling platform for organizations"></picture></a>
+</p>
 
 ### 🚀 Contributing
 
