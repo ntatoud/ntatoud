@@ -15,12 +15,12 @@
 ### 👨‍💻 Projects
 
 <p>
-  <a href="https://github.com/ntatoud/zenvie"><img src="assets/cards/zenvie-light.svg#gh-light-mode-only" width="49%" alt="Zenvie"></a>
-  <a href="https://github.com/ntatoud/zenvie"><img src="assets/cards/zenvie-dark.svg#gh-dark-mode-only" width="49%" alt="Zenvie"></a>
-  <a href="https://github.com/ntatoud/courriel"><img src="assets/cards/courriel-light.svg#gh-light-mode-only" width="49%" alt="Courriel"></a>
-  <a href="https://github.com/ntatoud/courriel"><img src="assets/cards/courriel-dark.svg#gh-dark-mode-only" width="49%" alt="Courriel"></a>
-  <a href="https://github.com/BearStudio/cowat-v2"><img src="assets/cards/cowat-light.svg#gh-light-mode-only" width="49%" alt="Cowat"></a>
-  <a href="https://github.com/BearStudio/cowat-v2"><img src="assets/cards/cowat-dark.svg#gh-dark-mode-only" width="49%" alt="Cowat"></a>
+  <a href="https://github.com/ntatoud/zenvie#gh-light-mode-only"><img src="assets/cards/zenvie-light.svg" width="49%" alt="Zenvie"></a>
+  <a href="https://github.com/ntatoud/zenvie#gh-dark-mode-only"><img src="assets/cards/zenvie-dark.svg" width="49%" alt="Zenvie"></a>
+  <a href="https://github.com/ntatoud/courriel#gh-light-mode-only"><img src="assets/cards/courriel-light.svg" width="49%" alt="Courriel"></a>
+  <a href="https://github.com/ntatoud/courriel#gh-dark-mode-only"><img src="assets/cards/courriel-dark.svg" width="49%" alt="Courriel"></a>
+  <a href="https://github.com/BearStudio/cowat-v2#gh-light-mode-only"><img src="assets/cards/cowat-light.svg" width="49%" alt="Cowat"></a>
+  <a href="https://github.com/BearStudio/cowat-v2#gh-dark-mode-only"><img src="assets/cards/cowat-dark.svg" width="49%" alt="Cowat"></a>
 </p>
 
 ### 🚀 Contributing
