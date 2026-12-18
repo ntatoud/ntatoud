@@ -15,9 +15,9 @@
 ### 👨‍💻 Projects
 
 <p>
-  <a href="https://github.com/ntatoud/zenvie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zenvie-dark.svg"><img src="assets/cards/zenvie-light.svg" width="49%" alt="Zenvie: wishlists shared with friends"></picture></a>
-  <a href="https://github.com/ntatoud/courriel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/courriel-dark.svg"><img src="assets/cards/courriel-light.svg" width="49%" alt="Courriel: desktop mail client your AI agent can sort"></picture></a>
-  <a href="https://github.com/BearStudio/cowat-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cowat-dark.svg"><img src="assets/cards/cowat-light.svg" width="49%" alt="Cowat: carpooling platform for organizations"></picture></a>
+  <a href="https://github.com/ntatoud/zenvie"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ntatoud/ntatoud/main/assets/cards/zenvie-dark.svg"><img src="https://raw.githubusercontent.com/ntatoud/ntatoud/main/assets/cards/zenvie-light.svg" width="49%" alt="Zenvie: wishlists shared with friends"></picture></a>
+  <a href="https://github.com/ntatoud/courriel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ntatoud/ntatoud/main/assets/cards/courriel-dark.svg"><img src="https://raw.githubusercontent.com/ntatoud/ntatoud/main/assets/cards/courriel-light.svg" width="49%" alt="Courriel: desktop mail client your AI agent can sort"></picture></a>
+  <a href="https://github.com/BearStudio/cowat-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ntatoud/ntatoud/main/assets/cards/cowat-dark.svg"><img src="https://raw.githubusercontent.com/ntatoud/ntatoud/main/assets/cards/cowat-light.svg" width="49%" alt="Cowat: carpooling platform for organizations"></picture></a>
 </p>
 
 ### 🚀 Contributing
