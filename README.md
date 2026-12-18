@@ -25,7 +25,7 @@
 
 ### 🚀 Contributing
 
-- [**start-ui-web**](https://github.com/BearStudio/start-ui-web) — Opinionated UI starter from the BearStudio team <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=dark"><img alt="start-ui-web stars" src="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=light"></picture>
+- [**start-ui-web**](https://github.com/BearStudio/start-ui-web) — Opinionated UI starter from the BearStudio team <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=dark&size=xs"><img align="absmiddle" alt="start-ui-web stars" src="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=light&size=xs"></picture>
 
 ---
 
