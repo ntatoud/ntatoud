@@ -14,14 +14,18 @@
 
 ### 👨‍💻 Projects
 
-- [**cowat-v2**](https://github.com/ntatoud/cowat-v2) — Carpooling management platform for organizations (full-stack TypeScript)
-- [**react-http**](https://github.com/ntatoud/react-http) — A React renderer for HTTP servers: define backend routes declaratively with JSX
-- [**achievements-manager**](https://github.com/ntatoud/achievements-manager) — Type-safe achievement tracking for web apps, tiny core with optional React bindings
-- [**typed-variant-system**](https://github.com/ntatoud/typed-variant-system) — Minimal, type-safe core for defining variant systems
+<p>
+  <a href="https://github.com/ntatoud/zenvie#gh-light-mode-only"><img src="assets/cards/zenvie-light.svg" width="49%" alt="Zenvie"></a>
+  <a href="https://github.com/ntatoud/zenvie#gh-dark-mode-only"><img src="assets/cards/zenvie-dark.svg" width="49%" alt="Zenvie"></a>
+  <a href="https://github.com/ntatoud/courriel#gh-light-mode-only"><img src="assets/cards/courriel-light.svg" width="49%" alt="Courriel"></a>
+  <a href="https://github.com/ntatoud/courriel#gh-dark-mode-only"><img src="assets/cards/courriel-dark.svg" width="49%" alt="Courriel"></a>
+  <a href="https://github.com/BearStudio/cowat-v2#gh-light-mode-only"><img src="assets/cards/cowat-light.svg" width="49%" alt="Cowat"></a>
+  <a href="https://github.com/BearStudio/cowat-v2#gh-dark-mode-only"><img src="assets/cards/cowat-dark.svg" width="49%" alt="Cowat"></a>
+</p>
 
 ### 🚀 Contributing
 
-- [**start-ui-web**](https://github.com/BearStudio/start-ui-web) — Opinionated UI starter from the BearStudio team <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=dark"><img alt="start-ui-web stars" src="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=light"></picture>
+- [**start-ui-web**](https://github.com/BearStudio/start-ui-web) — Opinionated UI starter from the BearStudio team <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=dark&size=xs"><img align="absmiddle" alt="start-ui-web stars" src="https://shieldcn.dev/github/stars/BearStudio/start-ui-web.svg?mode=light&size=xs"></picture>
 
 ---
 
