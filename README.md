@@ -15,9 +15,12 @@
 ### 👨‍💻 Projects
 
 <p>
-  <a href="https://github.com/ntatoud/zenvie"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ntatoud/ntatoud/5f29413bf29c3f8861db54bb27632ca52dd2c347/assets/cards/zenvie-dark.svg"><img src="https://raw.githubusercontent.com/ntatoud/ntatoud/5f29413bf29c3f8861db54bb27632ca52dd2c347/assets/cards/zenvie-light.svg" width="49%" alt="Zenvie: wishlists shared with friends"></picture></a>
-  <a href="https://github.com/ntatoud/courriel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ntatoud/ntatoud/5f29413bf29c3f8861db54bb27632ca52dd2c347/assets/cards/courriel-dark.svg"><img src="https://raw.githubusercontent.com/ntatoud/ntatoud/5f29413bf29c3f8861db54bb27632ca52dd2c347/assets/cards/courriel-light.svg" width="49%" alt="Courriel: desktop mail client your AI agent can sort"></picture></a>
-  <a href="https://github.com/BearStudio/cowat-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ntatoud/ntatoud/5f29413bf29c3f8861db54bb27632ca52dd2c347/assets/cards/cowat-dark.svg"><img src="https://raw.githubusercontent.com/ntatoud/ntatoud/5f29413bf29c3f8861db54bb27632ca52dd2c347/assets/cards/cowat-light.svg" width="49%" alt="Cowat: carpooling platform for organizations"></picture></a>
+  <a href="https://github.com/ntatoud/zenvie"><img src="assets/cards/zenvie-light.svg#gh-light-mode-only" width="49%" alt="Zenvie"></a>
+  <a href="https://github.com/ntatoud/zenvie"><img src="assets/cards/zenvie-dark.svg#gh-dark-mode-only" width="49%" alt="Zenvie"></a>
+  <a href="https://github.com/ntatoud/courriel"><img src="assets/cards/courriel-light.svg#gh-light-mode-only" width="49%" alt="Courriel"></a>
+  <a href="https://github.com/ntatoud/courriel"><img src="assets/cards/courriel-dark.svg#gh-dark-mode-only" width="49%" alt="Courriel"></a>
+  <a href="https://github.com/BearStudio/cowat-v2"><img src="assets/cards/cowat-light.svg#gh-light-mode-only" width="49%" alt="Cowat"></a>
+  <a href="https://github.com/BearStudio/cowat-v2"><img src="assets/cards/cowat-dark.svg#gh-dark-mode-only" width="49%" alt="Cowat"></a>
 </p>
 
 ### 🚀 Contributing
